@@ -1,0 +1,7 @@
+10,2,Zebra,a-b,a.b,a0,big,cr,ctl,esc,f,g,id,lines,list,n,note,objs,ok,one,quote,"say,""hi""",tab,user,user.name,user.nothing,user.tags,é,😀,
+,,,,,,,,,,0.000001,1e-7,1,,,1e+21,  padded  ,,false,,,,,,Ada,,"[""x"",""y, z""]",,,
+,,,,,,,"ab",,,,,2,"one
+two",[],,,"[{""k"":""v"",""n"":null},[true]]",,[7],"she said ""hi""",,a	b,,"dotted key, same column as user.name",,,,,
+10,2,capital Z sorts before lower case,-2.5,a.b,,,,,,,,3,,,,,,,,,key needs quotes,,,,,,é after z,astral,private use
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,9007199254740991,,,slash / back \ uni é,,,5,,,,,,,,,,,5,,,,,,
